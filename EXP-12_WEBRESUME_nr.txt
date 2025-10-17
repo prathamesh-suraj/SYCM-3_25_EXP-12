@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neha Raparti - Web Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #f0f7ff, #ffffff);
+      scroll-behavior: smooth;
+    }
+
+    /* Smooth section animations */
+    section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Image glow effect */
+    .profile-img {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .profile-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Navbar hover animation */
+    nav ul li a {
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    nav ul li a::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -3px;
+      left: 0;
+      background-color: #facc15;
+      transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+
+    /* Button hover animation */
+    .btn-hover {
+      transition: all 0.3s ease;
+    }
+    .btn-hover:hover {
+      background-color: #2563eb;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: linear-gradient(to right, #1e3a8a, #2563eb);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 text-white py-3 shadow-md sticky top-0 z-50 backdrop-blur-md bg-opacity-90">
+    <div class="max-w-5xl mx-auto flex justify-between items-center px-4">
+      <h1 class="text-xl font-semibold tracking-wide">Neha Raparti</h1>
+      <ul class="flex gap-6 text-sm">
+        <li><a href="#about" class="hover:text-yellow-300">About</a></li>
+        <li><a href="#skills" class="hover:text-yellow-300">Skills</a></li>
+        <li><a href="#projects" class="hover:text-yellow-300">Projects</a></li>
+        <li><a href="#education" class="hover:text-yellow-300">Education</a></li>
+        <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="text-center py-12 px-6">
+    <img src="https://static.vecteezy.com/system/resources/previews/039/845/007/non_2x/placeholder-avatar-female-person-default-woman-avatar-image-gray-profile-anonymous-face-picture-illustration-isolated-on-white-vector.jpg"
+      alt="profile" class="w-28 h-28 rounded-full mx-auto shadow-lg profile-img">
+    <h2 class="text-3xl font-semibold text-blue-700 mt-4">About Me</h2>
+    <p class="mt-3 text-gray-700 max-w-2xl mx-auto text-base leading-relaxed">
+      Hi! I'm <strong>Neha Raparti</strong> — an enthusiastic and creative web developer passionate about building responsive, visually appealing, and user-friendly websites. I enjoy learning new technologies and exploring design concepts to create meaningful digital experiences.
+    </p>
+  </section>
+
+  <!-- Objective Section -->
+  <section id="objective" class="text-center py-12 bg-gradient-to-r from-blue-100 to-purple-100">
+    <h2 class="text-3xl font-semibold text-blue-700 mb-3">🎯 Objective</h2>
+    <p class="text-gray-700 text-base max-w-2xl mx-auto">
+      To secure a challenging position as a web developer where I can utilize my skills in HTML, CSS, and JavaScript to create responsive and user-friendly websites while continuously learning and growing.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="text-center py-12">
+    <h2 class="text-3xl font-semibold text-blue-700 mb-6">💻 Skills</h2>
+    <div class="flex flex-wrap justify-center gap-3">
+      <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm shadow-md hover:bg-blue-700 btn-hover">HTML</span>
+      <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm shadow-md hover:bg-blue-700 btn-hover">CSS</span>
+      <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm shadow-md hover:bg-blue-700 btn-hover">JavaScript (Basics)</span>
+      <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm shadow-md hover:bg-blue-700 btn-hover">Tailwind CSS</span>
+      <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm shadow-md hover:bg-blue-700 btn-hover">Responsive Design</span>
+      <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm shadow-md hover:bg-blue-700 btn-hover">C Programming</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="text-center py-12 px-6 bg-gradient-to-r from-purple-100 to-blue-100">
+    <h2 class="text-3xl font-semibold text-blue-700 mb-6">🚀 Projects</h2>
+
+    <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-all duration-300">
+      <h3 class="font-semibold text-lg text-gray-800">🌦️ Weather App</h3>
+      <p class="text-sm text-gray-600 mt-2">Developed a responsive weather forecast web app using JavaScript and OpenWeather API. The app displays real-time weather data for any city with a clean and modern UI.</p>
+    </div>
+
+    <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-6 mt-6 hover:shadow-xl transition-all duration-300">
+      <h3 class="font-semibold text-lg text-gray-800">💻 Arduino Based Dustbin</h3>
+      <p class="text-sm text-gray-600 mt-2">Used Arduino UNO and ultrasonic sensors to make a self-opening smart dustbin system for better hygiene and automation.</p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="text-center py-12">
+    <h2 class="text-3xl font-semibold text-blue-700 mb-3">📚 Education</h2>
+    <p class="text-gray-700 text-base">
+      🎓 <strong>B.Tech in Computer Science</strong> — Sakec College of Engineering, Mumbai (2024 - 2028)
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="text-center py-12 px-6">
+    <h2 class="text-3xl font-semibold text-blue-700 mb-4">📞 Contact</h2>
+    <p class="text-gray-700 text-base">Feel free to reach out for collaborations or project discussions!</p>
+    <div class="mt-4 space-y-1 text-base">
+      <p>📧 <a href="mailto:neharaparti111@gmail.com" class="text-blue-600 hover:underline">neharaparti111@gmail.com</a></p>
+      <p>📱 +91 98765 43210</p>
+      <p>🐙 <a href="https://github.com/your-github-username" class="text-blue-600 hover:underline">github.com/your-github-username</a></p>
+    </div>
+  </section>
+
+  <footer class="text-white text-center text-xs py-4 mt-6 shadow-md">
+    © 2025 <strong>Neha Raparti</strong> | Designed with ❤️ using Tailwind CSS
+  </footer>
+
+  <script>
+    // Section fade-in effect on scroll
+    const sections = document.querySelectorAll("section");
+    const revealOnScroll = () => {
+      sections.forEach((sec) => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) sec.classList.add("visible");
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+
+</body>
+</html>
